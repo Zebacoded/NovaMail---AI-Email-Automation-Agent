@@ -1,0 +1,138 @@
+:root {
+    --nm-bg: #0F172A;
+    --nm-surface: #1E293B;
+    --nm-surface-alt: #263449;
+    --nm-border: #334155;
+    --nm-text: #F8FAFC;
+    --nm-text-muted: #94A3B8;
+    --nm-accent: #6366F1;
+    --nm-accent-2: #8B5CF6;
+    --nm-success: #22C55E;
+    --nm-warning: #F59E0B;
+    --nm-danger: #EF4444;
+}
+
+.stApp {
+    background-color: var(--nm-bg);
+    color: var(--nm-text);
+}
+
+section[data-testid="stSidebar"] {
+    background-color: var(--nm-surface);
+    border-right: 1px solid var(--nm-border);
+}
+
+h1, h2, h3, h4, h5, h6, p, span, label, .stMarkdown {
+    color: var(--nm-text);
+}
+
+/* ---------- Hero banner ---------- */
+.hero-card {
+    background: linear-gradient(135deg, var(--nm-accent) 0%, var(--nm-accent-2) 100%);
+    border-radius: 18px;
+    padding: 28px 32px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 24px rgba(99, 102, 241, 0.25);
+}
+
+.hero-title {
+    font-size: 1.9rem;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 6px;
+    line-height: 1.2;
+}
+
+.hero-sub {
+    font-size: 0.95rem;
+    color: rgba(255, 255, 255, 0.9);
+    max-width: 720px;
+    line-height: 1.5;
+}
+
+/* ---------- Metric cards ---------- */
+.metric-card {
+    background: var(--nm-surface);
+    border: 1px solid var(--nm-border);
+    border-radius: 14px;
+    padding: 18px 20px;
+    height: 100%;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.metric-title {
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--nm-text-muted);
+    margin-bottom: 8px;
+}
+
+.metric-value {
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: var(--nm-text);
+    line-height: 1.2;
+}
+
+.metric-growth {
+    font-size: 0.78rem;
+    color: var(--nm-success);
+    margin-top: 6px;
+    font-weight: 600;
+}
+
+/* ---------- Generic content card ---------- */
+.card {
+    background: var(--nm-surface);
+    border: 1px solid var(--nm-border);
+    border-radius: 14px;
+    padding: 20px 22px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    margin-bottom: 16px;
+}
+
+.card h3 {
+    margin-top: 0;
+    font-size: 1.05rem;
+    font-weight: 700;
+}
+
+.card hr {
+    border-color: var(--nm-border);
+    margin: 10px 0;
+}
+
+/* ---------- Buttons ---------- */
+.stButton > button {
+    background: linear-gradient(135deg, var(--nm-accent) 0%, var(--nm-accent-2) 100%);
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-weight: 700;
+    transition: opacity 0.15s ease;
+}
+
+.stButton > button:hover {
+    opacity: 0.9;
+    color: #ffffff;
+}
+
+/* ---------- Inputs ---------- */
+.stTextInput input,
+.stTextArea textarea,
+.stSelectbox div[data-baseweb="select"],
+.stNumberInput input {
+    background-color: var(--nm-surface-alt) !important;
+    color: var(--nm-text) !important;
+    border-radius: 10px !important;
+    border: 1px solid var(--nm-border) !important;
+}
+
+/* ---------- DataFrames ---------- */
+[data-testid="stDataFrame"] {
+    border: 1px solid var(--nm-border);
+    border-radius: 12px;
+    overflow: hidden;
+}
